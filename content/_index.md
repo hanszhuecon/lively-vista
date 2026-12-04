@@ -86,10 +86,8 @@ sections:
         <a href="https://sites.google.com/view/paul-hs-kim/home">Paul Kim</a>
         </p>
 
-        <p class="paper-status"> Latest draft: October 2026</p>
-
+        <p class="paper-status">Draft available upon request</p>
         <div class="paper-actions">
-        <a class="paper-button" href="/uploads/reinsurance_privatecred_draft.pdf">Paper</a>
             <details class="paper-details">
               <summary>Abstract</summary>
               <div class="paper-abstract">
